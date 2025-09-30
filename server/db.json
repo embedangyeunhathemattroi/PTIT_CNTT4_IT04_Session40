@@ -1,0 +1,210 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "quần",
+      "description": "Quần chất liệu dày dặn, thoải mái",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "áo",
+      "description": "Các loại áo sơ mi, thun, khoác",
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "name": "mũ",
+      "description": "Mũ lưỡi trai, mũ len, mũ bảo hộ",
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "name": "giày",
+      "description": "Giày sneaker, giày da, giày thể thao",
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "name": "váy",
+      "description": "Váy công sở, váy dạ hội, váy ngắn",
+      "status": "active"
+    },
+    {
+      "id": 6,
+      "name": "túi",
+      "description": "Túi xách, túi tote, túi da",
+      "status": "active"
+    },
+    {
+      "id": 7,
+      "name": "kính",
+      "description": "Kính râm, kính thời trang",
+      "status": "active"
+    },
+    {
+      "id": 8,
+      "name": "dép",
+      "description": "Dép lê, dép quai hậu",
+      "status": "active"
+    },
+    {
+      "id": 9,
+      "name": "áo khoác",
+      "description": "Áo khoác jean, áo khoác mùa đông",
+      "status": "active"
+    },
+    {
+      "id": 10,
+      "name": "đồng hồ",
+      "description": "Đồng hồ cơ, đồng hồ điện tử",
+      "status": "active"
+    }
+  ],
+  "products": [
+    {
+      "name": "quần âu",
+      "categoryId": 1,
+      "price": 500000,
+      "image": "http://res.cloudinary.com/dmvcyvtui/image/upload/v1759218395/jsukx3ofpefetrrwwlha.jpg",
+      "status": "active",
+      "id": 3
+    },
+    {
+      "name": "quần nam",
+      "categoryId": 1,
+      "price": 10000,
+      "image": "http://res.cloudinary.com/dmvcyvtui/image/upload/v1759218553/qvhmqncvsnmxwmevqadm.jpg",
+      "status": "active",
+      "id": 4
+    },
+    {
+      "name": "quần short",
+      "categoryId": 1,
+      "price": 80000,
+      "image": "http://res.cloudinary.com/dmvcyvtui/image/upload/v1759219083/wisi8rv5kya9p5ejiqj5.jpg",
+      "status": "active",
+      "id": 5
+    },
+    {
+      "id": 6,
+      "name": "áo sơ mi trắng",
+      "categoryId": 2,
+      "price": 150000,
+      "image": "data:image/jpeg;base64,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",
+      "status": "active"
+    },
+    {
+      "id": 7,
+      "name": "áo thun đen",
+      "categoryId": 2,
+      "price": 120000,
+      "image": "https://pos.nvncdn.com/492284-9176/ps/20230823_hCRqmT37ek.jpeg?v=1692792715",
+      "status": "inactive"
+    },
+    {
+      "id": 8,
+      "name": "mũ lưỡi trai",
+      "categoryId": 3,
+      "price": 80000,
+      "image": "https://www.chapi.vn/img/product/2022/5/15/mu-luoi-trai-theu-classic-27-500x500.jpg",
+      "status": "active"
+    },
+    {
+      "id": 9,
+      "name": "mũ len",
+      "categoryId": 3,
+      "price": 60000,
+      "image": "https://sakurafashion.vn/upload/sanpham/large/169892-mu-len-nu-long-tho-mua-dong-am-ap-3.jpg",
+      "status": "active"
+    },
+    {
+      "id": 10,
+      "name": "giày sneaker",
+      "categoryId": 4,
+      "price": 900000,
+      "image": "https://laforce.vn/wp-content/uploads/2022/08/giay-sneaker-la-gi-2.jpg",
+      "status": "active"
+    },
+    {
+      "id": 11,
+      "name": "giày da nam",
+      "categoryId": 4,
+      "price": 1500000,
+      "image": "https://www.chapi.vn/img/product/2019/8/3/giay-da-nam-trung-nien-daragon-fly-10-new.jpg",
+      "status": "inactive"
+    },
+    {
+      "id": 12,
+      "name": "váy công sở",
+      "categoryId": 5,
+      "price": 300000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRCxy1HfIF7QrWcu__r-aPzErYxEXpp3aHoA&s",
+      "status": "active"
+    },
+    {
+      "id": 13,
+      "name": "váy dạ hội",
+      "categoryId": 5,
+      "price": 1200000,
+      "image": "https://bizweb.dktcdn.net/thumb/large/100/208/198/products/2956-dam-du-tiec-dang-dai-vai-ngang-xep-ly-eo-sang-trong-2.jpg?v=1731469692033",
+      "status": "active"
+    },
+    {
+      "id": 14,
+      "name": "túi xách da",
+      "categoryId": 6,
+      "price": 800000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFJRKP_0R_BL5XMSr__wHfmf3vqmCPYpD6xw&s",
+      "status": "active"
+    },
+    {
+      "id": 15,
+      "name": "túi tote vải",
+      "categoryId": 6,
+      "price": 200000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx8Djm4wSWuZfSEvSkt3zT_Liv-Q5FabRQxw&s",
+      "status": "inactive"
+    },
+    {
+      "id": 16,
+      "name": "kính râm",
+      "categoryId": 7,
+      "price": 250000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNfCuKojcex8F2iQZAjTYxL0iV665Ilum2wA&s",
+      "status": "active"
+    },
+    {
+      "id": 17,
+      "name": "dép quai hậu",
+      "categoryId": 8,
+      "price": 120000,
+      "image": "https://product.hstatic.net/1000011840/product/dep-quai-hau-be-gai-di-hoc-sg86_3b2b2e3f92c848719ffbff53c61984ba.jpg",
+      "status": "active"
+    },
+    {
+      "id": 18,
+      "name": "áo khoác jean",
+      "categoryId": 9,
+      "price": 350000,
+      "image": "https://product.hstatic.net/200000325151/product/ao-fn8_ok__51fa8e74316448129322893d7f0e4f0a.png",
+      "status": "active"
+    },
+    {
+      "id": 19,
+      "name": "đồng hồ cơ",
+      "categoryId": 10,
+      "price": 2500000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWA0WkSey3xfujfG-yadxLbxNA_oZMmaaKfA&s",
+      "status": "active"
+    },
+    {
+      "id": "aa6b0559-5da4-488d-bb93-a50fa70a4aef",
+      "name": "áo dài",
+      "price": 2000000,
+      "categoryId": 2,
+      "image": "blob:http://localhost:5173/4823583a-d0cb-429a-987c-3ae654d5d030",
+      "status": "inactive"
+    }
+  ]
+}
